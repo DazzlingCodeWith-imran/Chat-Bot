@@ -1,0 +1,9 @@
+git add .
+git commit -m "Your commit message"
+git push
+{
+  "type": "message",
+  "sender_id": 1,
+  "recipient_id": 7,
+  "content": "Hello from Sj Solution!"
+}
